@@ -29,7 +29,7 @@ const PROJECTS = [
     category: "Estimating",
     description: "Performed commercial interior finishes quantity takeoffs using PlanSwift and architectural drawings. My responsibilities included measuring drywall areas by wall type and height, calculating materials for gypsum boards, metal studs, tracks, insulation, fasteners, and accessories, and estimating suspended ceiling systems, including panels, runners, cross tees, and hanger wires. I applied material waste allowances, prepared detailed BOQs and material summaries in Excel, and created marked-up drawings for quantity references.",
     software: "PlanSwift, Microsoft Excel",
-    image: "Paint.png",
+    image: "Screenshot 2026-12-04 121229.png",
     pdf: "https://drive.google.com/drive/folders/1JdfsgS5HkQ5mUO8tpxvSyM2XhUp7aKiD?usp=sharing",
     overview: "Commercial interior finishes quantity takeoff covering drywall systems, metal framing, insulation, and suspended ceilings using PlanSwift and architectural drawings.",
     scope: "Commercial drywall and suspended ceiling quantity takeoff, including material calculations, waste allowances, BOQ preparation, and marked-up drawings using PlanSwift.",
