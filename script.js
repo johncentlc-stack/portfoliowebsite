@@ -23,7 +23,19 @@ const PROJECTS = [
     scope: "Performed quantity takeoffs for wall paint, ceiling paint, baseboards, and painted doors. Measurements were separated by room and specified finish, including primary and accent paint colors. Drawing markups were prepared to visually identify measured areas and support quantity verification.",
     deliverables: "Color-coded takeoff markups, room-by-room painting quantities, finish-specific measurements, wastage-adjusted quantities, and a structured Division 09 painting estimate worksheet ready for labor and material pricing.",
     takeaways: "Improved my ability to interpret architectural finish information and interior elevations, distinguish multiple paint systems, measure irregular and room-specific surfaces, organize quantities by CSI trade and finish code, and maintain traceable takeoff markups for review and verification."
-  }
+  },
+  {
+    title: "Commercial Restaurant Quantity Takeoff",
+    category: "Estimating",
+    description: "Performed commercial interior finishes quantity takeoffs using PlanSwift and architectural drawings. My responsibilities included measuring drywall areas by wall type and height, calculating materials for gypsum boards, metal studs, tracks, insulation, fasteners, and accessories, and estimating suspended ceiling systems, including panels, runners, cross tees, and hanger wires. I applied material waste allowances, prepared detailed BOQs and material summaries in Excel, and created marked-up drawings for quantity references.",
+    software: "PlanSwift, Microsoft Excel",
+    image: "Paint.png",
+    pdf: "https://drive.google.com/drive/folders/1JdfsgS5HkQ5mUO8tpxvSyM2XhUp7aKiD?usp=sharing",
+    overview: "Commercial interior finishes quantity takeoff covering drywall systems, metal framing, insulation, and suspended ceilings using PlanSwift and architectural drawings.",
+    scope: "Commercial drywall and suspended ceiling quantity takeoff, including material calculations, waste allowances, BOQ preparation, and marked-up drawings using PlanSwift.",
+    deliverables: "Detailed quantity takeoff, marked-up drawings, BOQ, and material summary.",
+    takeaways: "Strengthened skills in drawing interpretation, material estimation, quantity calculations, waste allowance application, and BOQ preparation."
+  },
  
 ];
 
